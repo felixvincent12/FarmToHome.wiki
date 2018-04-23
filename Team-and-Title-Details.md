@@ -1,4 +1,4 @@
 # Our team project are:
-_Felix Vincent_
-_Lei Sing Hong_
-_Felicia Andayani_
+1. _Felix Vincent_
+1. _Lei Sing Hong_
+1. _Felicia Andayani_
